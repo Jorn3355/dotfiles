@@ -1,0 +1,40 @@
+{
+    "include": [
+        "$HOME/.config/waybar/modules/modules-main.jsonc",
+        "$HOME/.config/waybar/modules/modules-groups.jsonc",
+        "$HOME/.config/waybar/modules/modules-custom.jsonc",
+    ],
+
+    "layer": "top",
+    "position": "top",
+    "mod": "dock",
+    "exclusive": true,
+    "passthrough": false,
+    "gtk-layer-shell": true,
+    "reload_style_on_change": true,
+
+    "modules-left": [
+        "custom/launch_rofi", 
+        "tray", 
+        "hyprland/workspaces#preview", 
+        "custom/weather",
+        "mpris" 
+    ],
+
+    "modules-center": [
+        "power-profiles-daemon",
+        "clock",
+        "custom/notify"
+    ],
+
+    "modules-right": [
+        "pulseaudio", 
+        "group/sysinfo", 
+        "idle_inhibitor", 
+        "custom/clipboard", 
+        "battery", 
+        "backlight",  
+        "group/network", 
+        "custom/power_btn"
+    ],
+}

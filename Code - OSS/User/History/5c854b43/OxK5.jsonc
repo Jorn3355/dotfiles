@@ -1,0 +1,55 @@
+{
+    "include": [
+        "$HOME/.config/waybar/modules/modules-main.jsonc",
+        "$HOME/.config/waybar/modules/modules-groups.jsonc",
+        "$HOME/.config/waybar/modules/modules-custom.jsonc",
+    ],
+
+    "layer": "top",
+    "position": "top",
+    "mod": "dock",
+    "width": 1720,
+    "exclusive": true,
+    "passthrough": false,
+    "gtk-layer-shell": true,
+    "reload_style_on_change": true,
+
+    "modules-left": ["group/left"],
+
+    "modules-center": ["group/middle"],
+
+    "modules-right": ["group/right"],
+
+    "group/left": {
+        "orientation": "horizontal",
+        "modules": [
+            "hyprland/workspaces#preview",
+            "mpris",
+            "custom/weather"
+        ]
+    },
+
+    "group/middle": {
+        "orientation": "horizontal",
+        "modules": [
+            "power-profiles-daemon",
+            "clock",
+            "custom/notify"
+        ]
+    },
+
+    "group/right": {
+        "orientation": "horizontal",
+        "modules": [
+            "pulseaudio", 
+            "idle_inhibitor", 
+            "custom/clipboard", 
+            "battery", 
+            "backlight",  
+            "group/network", 
+            "custom/power_btn"
+        ]
+    }
+    
+    
+}

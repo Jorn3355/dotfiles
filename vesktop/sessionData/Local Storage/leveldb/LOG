@@ -1,0 +1,23 @@
+2025/10/18-16:40:03.864 69f Reusing MANIFEST /home/jorn/.config/vesktop/sessionData/Local Storage/leveldb/MANIFEST-000001
+2025/10/18-16:40:03.917 69f Recovering log #66
+2025/10/18-16:40:03.927 69f Level-0 table #69: started
+2025/10/18-16:40:03.943 69f Level-0 table #69: 39456 bytes OK
+2025/10/18-16:40:03.960 69f Delete type=0 #66
+2025/10/18-16:40:03.960 69f Compacting 4@0 + 1@1 files
+2025/10/18-16:40:04.003 69f Generated table #71@0: 45 keys, 77739 bytes
+2025/10/18-16:40:04.003 69f Compacted 4@0 + 1@1 files => 77739 bytes
+2025/10/18-16:40:04.022 69f compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/10/18-16:40:04.022 69f Delete type=2 #65
+2025/10/18-16:40:04.022 69f Delete type=2 #67
+2025/10/18-16:40:04.022 69f Delete type=2 #69
+2025/10/18-16:40:04.022 69f Delete type=2 #61
+2025/10/18-16:40:04.022 69f Delete type=2 #63
+2025/10/18-16:41:03.983 69f Level-0 table #73: started
+2025/10/18-16:41:04.002 69f Level-0 table #73: 63244 bytes OK
+2025/10/18-16:41:04.013 69f Delete type=0 #70
+2025/10/18-16:45:05.042 69f Level-0 table #75: started
+2025/10/18-16:45:05.053 69f Level-0 table #75: 37297 bytes OK
+2025/10/18-16:45:05.062 69f Delete type=0 #72
+2025/10/18-16:50:05.042 69f Level-0 table #77: started
+2025/10/18-16:50:05.052 69f Level-0 table #77: 38787 bytes OK
+2025/10/18-16:50:05.061 69f Delete type=0 #74

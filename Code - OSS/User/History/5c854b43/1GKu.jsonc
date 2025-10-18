@@ -1,0 +1,59 @@
+{
+    "include": [
+        "$HOME/.config/waybar/modules/modules-main.jsonc",
+        "$HOME/.config/waybar/modules/modules-groups.jsonc",
+        "$HOME/.config/waybar/modules/modules-custom.jsonc",
+    ],
+
+    "layer": "top",
+    "position": "top",
+    "mod": "dock",
+    "exclusive": true,
+    "passthrough": false,
+    "gtk-layer-shell": true,
+    "reload_style_on_change": true,
+
+    "modules-left": [
+        "group/left"
+        // "custom/launch_rofi", 
+        // "tray", 
+        // "hyprland/workspaces#preview", 
+        // "custom/weather",
+        // "mpris" 
+    ],
+
+    "modules-center": [
+        "power-profiles-daemon",
+        "clock",
+        "custom/notify"
+    ],
+
+    "modules-right": [
+        "pulseaudio", 
+        "idle_inhibitor", 
+        "custom/clipboard", 
+        "battery", 
+        "backlight",  
+        "group/network", 
+        "custom/power_btn"
+    ],
+
+    "group/left": {
+        "orientation": "horizontal",
+        "modules": [
+            "customs/launch_rofi",
+            "hyprland/workspaces#preview",
+            "mpris",
+            "custom/weather",
+        ]
+    },
+
+    "group/middle": {
+        "orientation": "horizontal",
+        "modules": [
+            "power-profiles-daemon",
+            "clock",
+            "custom/notify"
+        ]
+    }
+}
