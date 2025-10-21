@@ -6,6 +6,12 @@
         "workspaces": [],
         "folders": [
             {
+                "folderUri": "file:///home/jorn/repos/hyprconf-v2/config/hypr"
+            },
+            {
+                "folderUri": "file:///home/jorn/.config/hypr"
+            },
+            {
                 "folderUri": "file:///home/jorn/.config/waybar"
             }
         ],
@@ -19,23 +25,60 @@
             "file:///home/jorn/repos/hyprconf-v2": "__default__profile__",
             "file:///home/jorn/.config/kitty": "__default__profile__",
             "file:///home/jorn/repos/hyprconf-v2/config/waybar": "__default__profile__",
-            "file:///home/jorn/repos/hyprconf-v2/config/rofi": "__default__profile__"
+            "file:///home/jorn/repos/hyprconf-v2/config/rofi": "__default__profile__",
+            "file:///home/jorn/.config": "__default__profile__",
+            "file:///home/jorn/.config/rofi": "__default__profile__",
+            "file:///home/jorn/repos/hyprconf-v2/config/hypr": "__default__profile__"
         },
         "emptyWindows": {}
     },
     "windowsState": {
         "lastActiveWindow": {
-            "folder": "file:///home/jorn/.config/waybar",
-            "backupPath": "/home/jorn/.config/Code - OSS/Backups/a5013c3de8a085cf21f6a26dc543f793",
+            "folder": "file:///home/jorn/repos/hyprconf-v2/config/hypr",
+            "backupPath": "/home/jorn/.config/Code - OSS/Backups/ff708eac23af2c5c535949f2a64040f4",
             "uiState": {
                 "mode": 1,
-                "x": 22,
+                "x": 967,
                 "y": 70,
                 "width": 931,
-                "height": 988
+                "height": 487
             }
         },
-        "openedWindows": []
+        "openedWindows": [
+            {
+                "folder": "file:///home/jorn/repos/hyprconf-v2/config/hypr",
+                "backupPath": "/home/jorn/.config/Code - OSS/Backups/ff708eac23af2c5c535949f2a64040f4",
+                "uiState": {
+                    "mode": 1,
+                    "x": 967,
+                    "y": 70,
+                    "width": 931,
+                    "height": 487
+                }
+            },
+            {
+                "folder": "file:///home/jorn/.config/hypr",
+                "backupPath": "/home/jorn/.config/Code - OSS/Backups/401f4c48762069472c114b12a06288c4",
+                "uiState": {
+                    "mode": 1,
+                    "x": 22,
+                    "y": 70,
+                    "width": 931,
+                    "height": 487
+                }
+            },
+            {
+                "folder": "file:///home/jorn/.config/waybar",
+                "backupPath": "/home/jorn/.config/Code - OSS/Backups/a5013c3de8a085cf21f6a26dc543f793",
+                "uiState": {
+                    "mode": 1,
+                    "x": 967,
+                    "y": 70,
+                    "width": 931,
+                    "height": 988
+                }
+            }
+        ]
     },
     "theme": "vs-dark",
     "themeBackground": "#1f1f1f",
@@ -61,7 +104,7 @@
             "editorPartMinWidth": 220,
             "titleBarHeight": 35,
             "activityBarWidth": 48,
-            "sideBarWidth": 232,
+            "sideBarWidth": 170,
             "auxiliaryBarWidth": 0,
             "statusBarHeight": 22,
             "windowBorder": false
@@ -69,8 +112,8 @@
     },
     "windowSplashWorkspaceOverride": {
         "layoutInfo": {
-            "sideBarWidth": 232,
-            "auxiliaryBarWidth": 300,
+            "sideBarWidth": 170,
+            "auxiliaryBarWidth": 170,
             "workspaces": {
                 "99c3e4a16889ea3a38660f481482fe8e": {
                     "sideBarVisible": true,
@@ -95,6 +138,18 @@
                 "ef2ae0db62243ddf93242f043fe4e8e8": {
                     "sideBarVisible": true,
                     "auxiliaryBarVisible": false
+                },
+                "7a811a4d2e35b2d7876e621fc81362ca": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "91773da70ce7200be61b7bb3b0fc522e": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
+                },
+                "49b202facda70b637caa7ce5078c66cc": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": true
                 }
             }
         }

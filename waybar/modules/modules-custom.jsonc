@@ -6,10 +6,10 @@
         "format": "",   // for arch
         //  "format": "󰣛",   // for fedora
         // "format": "",  // for opensuse
-        "on-click": "rofi -show drun -theme ~/.config/rofi/menu/menu.rasi || pkill rofi",
+        "on-click": "rofi -show drun",
         "on-click-right": "kitty --title yazi -e yazi",
         "tooltip": true,
-        "tooltip-format": "Left Click: Launch Rofi\nRight Click: Launch yazi"
+        "tooltip-format": "Left Click: Launch Wofi\nRight Click: Launch yazi"
     },
 
     // power menu ( universal )

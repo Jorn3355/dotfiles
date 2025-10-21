@@ -1,0 +1,10 @@
+2025-10-18 23:07:41.497 [info] Extension host with pid 72525 started
+2025-10-18 23:07:41.497 [info] Skipping acquiring lock for /home/jorn/.config/Code - OSS/User/workspaceStorage/4dcdc39c305fbd6fbf4dbd5f46d5fffa.
+2025-10-18 23:07:41.744 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-10-18 23:07:41.764 [info] ExtensionService#_doActivateExtension vscode.css-language-features, startup: false, activationEvent: 'onLanguage:css'
+2025-10-18 23:07:42.115 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-10-18 23:07:42.129 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-10-18 23:07:42.187 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-10-18 23:07:42.321 [info] Eager extensions activated
+2025-10-18 23:07:42.324 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-10-18 23:07:42.325 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'

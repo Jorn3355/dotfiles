@@ -1,24 +1,6 @@
-2025/10/16-16:55:33.749 8cca Reusing MANIFEST /home/jorn/.config/vesktop/sessionData/Local Storage/leveldb/MANIFEST-000001
-2025/10/16-16:55:33.753 8cca Recovering log #56
-2025/10/16-16:55:33.753 8cca Reusing old log /home/jorn/.config/vesktop/sessionData/Local Storage/leveldb/000056.log 
-2025/10/16-17:11:02.785 8cca Level-0 table #60: started
-2025/10/16-17:11:02.796 8cca Level-0 table #60: 56745 bytes OK
-2025/10/16-17:11:02.807 8cca Delete type=0 #56
-2025/10/16-17:11:02.807 8cca Compacting 4@0 + 1@1 files
-2025/10/16-17:11:02.818 8cca Generated table #61@0: 44 keys, 77538 bytes
-2025/10/16-17:11:02.818 8cca Compacted 4@0 + 1@1 files => 77538 bytes
-2025/10/16-17:11:02.826 8cca compacted to: files[ 0 1 1 0 0 0 0 ]
-2025/10/16-17:11:02.826 8cca Delete type=2 #52
-2025/10/16-17:11:02.826 8cca Delete type=2 #57
-2025/10/16-17:11:02.826 8cca Delete type=2 #54
-2025/10/16-17:11:02.827 8cca Delete type=2 #60
-2025/10/16-17:11:02.827 8cca Delete type=2 #50
-2025/10/16-17:17:47.581 8cca Level-0 table #63: started
-2025/10/16-17:17:47.591 8cca Level-0 table #63: 33292 bytes OK
-2025/10/16-17:17:47.599 8cca Delete type=0 #59
-2025/10/16-17:18:54.618 8ccb Level-0 table #65: started
-2025/10/16-17:18:54.629 8ccb Level-0 table #65: 32865 bytes OK
-2025/10/16-17:18:54.638 8ccb Delete type=0 #62
-2025/10/16-17:25:34.161 8ccb Level-0 table #67: started
-2025/10/16-17:25:34.183 8ccb Level-0 table #67: 33174 bytes OK
-2025/10/16-17:25:34.192 8ccb Delete type=0 #64
+2025/10/18-21:18:44.133 246f Reusing MANIFEST /home/jorn/.config/vesktop/sessionData/Local Storage/leveldb/MANIFEST-000001
+2025/10/18-21:18:44.166 246f Recovering log #101
+2025/10/18-21:18:44.167 246f Reusing old log /home/jorn/.config/vesktop/sessionData/Local Storage/leveldb/000101.log 
+2025/10/18-21:20:44.966 246f Level-0 table #105: started
+2025/10/18-21:20:44.976 246f Level-0 table #105: 48775 bytes OK
+2025/10/18-21:20:44.986 246f Delete type=0 #101

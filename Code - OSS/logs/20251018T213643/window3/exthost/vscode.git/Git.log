@@ -1,0 +1,56 @@
+2025-10-18 21:56:56.537 [info] [main] Log level: Info
+2025-10-18 21:56:56.537 [info] [main] Validating found git in: "git"
+2025-10-18 21:56:56.537 [info] [main] Using git "2.51.0" from "git"
+2025-10-18 21:56:56.537 [info] [Model][doInitialScan] Initial repository scan started
+2025-10-18 21:56:56.537 [info] > git rev-parse --show-toplevel [2ms]
+2025-10-18 21:56:56.537 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [2ms]
+2025-10-18 21:56:56.537 [info] [Model][openRepository] Opened repository (path): /home/jorn/.config
+2025-10-18 21:56:56.537 [info] [Model][openRepository] Opened repository (real path): /home/jorn/.config
+2025-10-18 21:56:56.537 [info] [Model][openRepository] Opened repository (kind): repository
+2025-10-18 21:56:56.537 [info] > git rev-parse --show-toplevel [2ms]
+2025-10-18 21:56:56.537 [info] > git config --get commit.template [7ms]
+2025-10-18 21:56:56.537 [info] > git rev-parse --show-toplevel [5ms]
+2025-10-18 21:56:56.537 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [19ms]
+2025-10-18 21:56:56.537 [info] > git rev-parse --show-toplevel [15ms]
+2025-10-18 21:56:56.571 [info] > git rev-parse --show-toplevel [31ms]
+2025-10-18 21:56:56.588 [info] > git rev-parse --show-toplevel [1ms]
+2025-10-18 21:56:56.588 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2025-10-18 21:56:56.593 [info] > git rev-parse --show-toplevel [1ms]
+2025-10-18 21:56:56.597 [info] > git rev-parse --show-toplevel [1ms]
+2025-10-18 21:56:56.600 [info] > git rev-parse --show-toplevel [1ms]
+2025-10-18 21:56:56.603 [info] > git rev-parse --show-toplevel [1ms]
+2025-10-18 21:56:56.607 [info] > git rev-parse --show-toplevel [1ms]
+2025-10-18 21:56:56.610 [info] > git rev-parse --show-toplevel [0ms]
+2025-10-18 21:56:56.614 [info] > git rev-parse --show-toplevel [1ms]
+2025-10-18 21:56:56.618 [info] > git status -z -uall [39ms]
+2025-10-18 21:56:56.647 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [4ms]
+2025-10-18 21:56:56.650 [info] > git rev-parse --show-toplevel [33ms]
+2025-10-18 21:56:56.656 [info] > git config --get --local branch.master.vscode-merge-base [6ms]
+2025-10-18 21:56:56.656 [warning] [Git][config] git config failed: Failed to execute git
+2025-10-18 21:56:56.659 [info] > git config --get commit.template [13ms]
+2025-10-18 21:56:56.659 [info] > git rev-parse --show-toplevel [4ms]
+2025-10-18 21:56:56.664 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [3ms]
+2025-10-18 21:56:56.664 [info] > git reflog master --grep-reflog=branch: Created from *. [5ms]
+2025-10-18 21:56:56.667 [info] > git rev-parse --show-toplevel [3ms]
+2025-10-18 21:56:56.670 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [4ms]
+2025-10-18 21:56:56.670 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2025-10-18 21:56:56.670 [warning] [Repository][getDefaultBranch] Failed to get default branch details: Failed to execute git.
+2025-10-18 21:56:56.680 [info] > git rev-parse --show-toplevel [11ms]
+2025-10-18 21:56:56.684 [info] > git merge-base refs/heads/master refs/remotes/origin/master [11ms]
+2025-10-18 21:56:56.688 [info] > git rev-parse --show-toplevel [4ms]
+2025-10-18 21:56:56.688 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [8ms]
+2025-10-18 21:56:56.692 [info] > git diff --name-status -z --diff-filter=ADMR 7c825ffb99a5cc0c0bf2f6e1ebc719307c7a6407...refs/remotes/origin/master [4ms]
+2025-10-18 21:56:56.693 [info] > git rev-parse --show-toplevel [2ms]
+2025-10-18 21:56:56.696 [info] > git rev-parse --show-toplevel [0ms]
+2025-10-18 21:56:56.700 [info] > git rev-parse --show-toplevel [1ms]
+2025-10-18 21:56:56.701 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-10-18 21:56:56.720 [info] > git status -z -uall [44ms]
+2025-10-18 21:56:57.015 [info] > git check-ignore -v -z --stdin [2ms]
+2025-10-18 21:57:01.071 [info] > git config --get commit.template [4ms]
+2025-10-18 21:57:01.071 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-10-18 21:57:01.078 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-10-18 21:57:01.106 [info] > git status -z -uall [32ms]
+2025-10-18 21:57:06.120 [info] > git config --get commit.template [3ms]
+2025-10-18 21:57:06.121 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1ms]
+2025-10-18 21:57:06.128 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2025-10-18 21:57:06.152 [info] > git status -z -uall [28ms]

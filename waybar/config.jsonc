@@ -22,6 +22,7 @@
     "group/left": {
         "orientation": "horizontal",
         "modules": [
+            "custom/launch_rofi",
             "hyprland/workspaces#preview",
             "mpris",
             "custom/weather"

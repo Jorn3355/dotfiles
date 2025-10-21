@@ -1,7 +1,8 @@
 @import "colors/Everforest.css";
 
 window#waybar {
-  background: rgba(39, 48, 52, 0.432);
+  /* background: rgba(39, 48, 52, 0.432); */
+  background: transparent;
   color: @foreground;
 }
 
@@ -352,7 +353,8 @@ tooltip label {
 }
 
 #right,
-#left {
+#left, 
+#middle {
   background-color: @color0;
   border-radius: 15px;
   font-size: 15px;
