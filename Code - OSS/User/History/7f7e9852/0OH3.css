@@ -1,7 +1,8 @@
 @import "colors/Everforest.css";
 
 window#waybar {
-  background: rgba(39, 48, 52, 0.432);
+  /* background: rgba(39, 48, 52, 0.432); */
+  background: transparent;
   color: @foreground;
 }
 
@@ -117,6 +118,7 @@ tooltip label {
   opacity: 0.8;
   padding: 0px 10px;
   margin: 3px 0px;
+  font-weight: bold;
 }
 
 #custom-system {
@@ -165,9 +167,10 @@ tooltip label {
 
 #battery {
   color: #a6e3a1;
-  background-color: transparent;
+  background-color: @color0;
   margin-right: 0;
   font-size: 14px;
+  border-radius: 15px;
 }
 
 @keyframes blink {
@@ -216,6 +219,7 @@ tooltip label {
 #network.speed {
   background-color: @color0;
   font-size: 15px;
+  border-radius: 15px;
 }
 
 #custom-updater {
@@ -301,7 +305,7 @@ tooltip label {
   margin-right: 10px;
   margin-left: 10px;
   padding: 0 20px;
-  font-size: 12px;
+  font-size: 15px;
 }
 
 #pulseaudio.microphone {
@@ -346,4 +350,15 @@ tooltip label {
   margin-top: 10px;
   border: 0px;
   border-radius: 15px;
+}
+
+#right,
+#left, 
+#middle {
+  background-color: @color0;
+  border-radius: 15px;
+  font-size: 15px;
+  font-weight: bold;
+  padding: 0px 10px;
+  margin: 3px 10px;
 }

@@ -34,14 +34,14 @@
     },
     "windowsState": {
         "lastActiveWindow": {
-            "folder": "file:///home/jorn/repos/hyprconf-v2/config/hypr",
-            "backupPath": "/home/jorn/.config/Code - OSS/Backups/ff708eac23af2c5c535949f2a64040f4",
+            "folder": "file:///home/jorn/.config/waybar",
+            "backupPath": "/home/jorn/.config/Code - OSS/Backups/a5013c3de8a085cf21f6a26dc543f793",
             "uiState": {
                 "mode": 1,
                 "x": 967,
                 "y": 70,
                 "width": 931,
-                "height": 487
+                "height": 988
             }
         },
         "openedWindows": [
